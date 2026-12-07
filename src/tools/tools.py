@@ -49,7 +49,7 @@ def web_search(query: str) -> str:
 # --------------------------------
 
 @tool
-def scrape_url(url: str) -> str:
+def scraple_url(url: str) -> str:
     """
     Scrape and extract clean readable content from a URL.
     Uses multiple extraction strategies for better reliability.
